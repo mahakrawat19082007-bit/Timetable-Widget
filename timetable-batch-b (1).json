@@ -1,0 +1,373 @@
+{
+  "meta": {
+    "department": "Department of Automation and Robotics",
+    "institute": "Army Institute of Technology, Pune",
+    "class": "SE ARE SEM-II",
+    "year": "2026-2027",
+    "wef": "01.01.2027",
+    "batch": "B",
+    "default_classroom": "LH-07"
+  },
+  "faculty": {
+    "LP": "Dr. Lalit Patil",
+    "PK": "Prof. Prasanna Kattimani",
+    "PVD": "Prof. P V Dorlikar",
+    "KS": "Dr. Krishnkant Sahu",
+    "AS": "Dr. Ashwini Sapkal",
+    "PB": "Prof. Priya Borkar",
+    "MM": "Dr. Meena More",
+    "NB": "Prof. Nitya Baskar"
+  },
+  "labs": {
+    "MRA": "Theory of Machine Lab",
+    "F&TE": "Fluid Mechanics / HT Lab",
+    "ADA": "Mechatronics Lab",
+    "MDM": "FE Computer Centre",
+    "LL": "HT Lab"
+  },
+  "days": {
+    "Mon": [
+      {
+        "time": "08:45-10:45",
+        "subject": "ADA",
+        "type": "lab",
+        "faculty": "PVD",
+        "room": "Mechatronics Lab"
+      },
+      {
+        "time": "10:45-11:00",
+        "subject": "Break",
+        "type": "break",
+        "faculty": "",
+        "room": ""
+      },
+      {
+        "time": "11:00-12:00",
+        "subject": "MDM",
+        "type": "lecture",
+        "faculty": "AS",
+        "room": "LH-07"
+      },
+      {
+        "time": "12:00-12:45",
+        "subject": "Lunch",
+        "type": "break",
+        "faculty": "",
+        "room": ""
+      },
+      {
+        "time": "12:45-13:45",
+        "subject": "ADA",
+        "type": "lecture",
+        "faculty": "PVD",
+        "room": "LH-07"
+      },
+      {
+        "time": "13:45-14:45",
+        "subject": "F&TE",
+        "type": "lecture",
+        "faculty": "PK",
+        "room": "LH-07"
+      },
+      {
+        "time": "14:45-15:45",
+        "subject": "F&TE",
+        "type": "lab",
+        "faculty": "PK",
+        "room": "Fluid Mechanics / HT Lab"
+      },
+      {
+        "time": "15:45-16:45",
+        "subject": "OE",
+        "type": "lecture",
+        "faculty": "KS",
+        "room": "LH-03"
+      }
+    ],
+    "Tue": [
+      {
+        "time": "08:45-09:45",
+        "subject": "MRA",
+        "type": "lecture",
+        "faculty": "LP",
+        "room": "LH-07"
+      },
+      {
+        "time": "09:45-10:45",
+        "subject": "ADA",
+        "type": "lecture",
+        "faculty": "PVD",
+        "room": "LH-07"
+      },
+      {
+        "time": "10:45-11:00",
+        "subject": "Break",
+        "type": "break",
+        "faculty": "",
+        "room": ""
+      },
+      {
+        "time": "11:00-12:00",
+        "subject": "F&TE",
+        "type": "lecture",
+        "faculty": "PK",
+        "room": "LH-03"
+      },
+      {
+        "time": "12:00-12:45",
+        "subject": "Lunch",
+        "type": "break",
+        "faculty": "",
+        "room": ""
+      },
+      {
+        "time": "12:45-13:45",
+        "subject": "MDM",
+        "type": "lab",
+        "faculty": "AS",
+        "room": "FECC"
+      },
+      {
+        "time": "13:45-14:45",
+        "subject": "ADA",
+        "type": "lab",
+        "faculty": "PVD",
+        "room": "FECC"
+      },
+      {
+        "time": "14:45-16:45",
+        "subject": "LL",
+        "type": "activity",
+        "faculty": "MM",
+        "room": "HT Lab"
+      }
+    ],
+    "Wed": [
+      {
+        "time": "08:45-10:45",
+        "subject": "MDM (DSML)",
+        "type": "lab",
+        "faculty": "PB",
+        "room": "FE Computer Centre"
+      },
+      {
+        "time": "10:45-11:00",
+        "subject": "Break",
+        "type": "break",
+        "faculty": "",
+        "room": ""
+      },
+      {
+        "time": "11:00-12:00",
+        "subject": "MRA",
+        "type": "lab",
+        "faculty": "LP",
+        "room": "Theory of Machine Lab"
+      },
+      {
+        "time": "12:00-12:45",
+        "subject": "Lunch",
+        "type": "break",
+        "faculty": "",
+        "room": ""
+      },
+      {
+        "time": "13:00-14:00",
+        "subject": "MDM",
+        "type": "lecture",
+        "faculty": "AS",
+        "room": "LH-03"
+      },
+      {
+        "time": "14:00-15:45",
+        "subject": "Lib",
+        "type": "lib",
+        "faculty": "",
+        "room": "Library"
+      }
+    ],
+    "Thu": [
+      {
+        "time": "08:45-09:45",
+        "subject": "MRA",
+        "type": "lecture",
+        "faculty": "LP",
+        "room": "LH-03"
+      },
+      {
+        "time": "09:45-10:45",
+        "subject": "MDM",
+        "type": "lecture",
+        "faculty": "AS",
+        "room": "LH-03"
+      },
+      {
+        "time": "10:45-11:00",
+        "subject": "Break",
+        "type": "break",
+        "faculty": "",
+        "room": ""
+      },
+      {
+        "time": "11:00-12:00",
+        "subject": "ADA",
+        "type": "lecture",
+        "faculty": "PVD",
+        "room": "LH-07"
+      },
+      {
+        "time": "12:00-12:45",
+        "subject": "Lunch",
+        "type": "break",
+        "faculty": "",
+        "room": ""
+      },
+      {
+        "time": "12:45-13:45",
+        "subject": "TW",
+        "type": "activity",
+        "faculty": "LP",
+        "room": "LH-07"
+      },
+      {
+        "time": "13:45-15:45",
+        "subject": "MRA",
+        "type": "lab",
+        "faculty": "LP",
+        "room": "Theory of Machine Lab"
+      },
+      {
+        "time": "15:45-16:45",
+        "subject": "Lib",
+        "type": "lib",
+        "faculty": "",
+        "room": "Library"
+      }
+    ],
+    "Fri": [
+      {
+        "time": "08:45-09:45",
+        "subject": "F&TE",
+        "type": "lecture",
+        "faculty": "PK",
+        "room": "LH-03"
+      },
+      {
+        "time": "09:45-10:45",
+        "subject": "MRA",
+        "type": "lecture",
+        "faculty": "LP",
+        "room": "LH-03"
+      },
+      {
+        "time": "10:45-11:00",
+        "subject": "Break",
+        "type": "break",
+        "faculty": "",
+        "room": ""
+      },
+      {
+        "time": "11:00-12:00",
+        "subject": "Lib",
+        "type": "lib",
+        "faculty": "",
+        "room": "Library"
+      },
+      {
+        "time": "12:00-12:45",
+        "subject": "Lunch",
+        "type": "break",
+        "faculty": "",
+        "room": ""
+      },
+      {
+        "time": "12:45-14:45",
+        "subject": "F&TE",
+        "type": "lab",
+        "faculty": "PK",
+        "room": "Fluid Mechanics / HT Lab"
+      },
+      {
+        "time": "14:45-16:45",
+        "subject": "Lib",
+        "type": "lib",
+        "faculty": "",
+        "room": "Library"
+      }
+    ],
+    "Sat": [
+      {
+        "time": "08:45-09:45",
+        "subject": "F&TE",
+        "type": "lecture",
+        "faculty": "PK",
+        "room": "LH-03"
+      },
+      {
+        "time": "09:45-10:45",
+        "subject": "MRA",
+        "type": "lecture",
+        "faculty": "LP",
+        "room": "LH-07"
+      },
+      {
+        "time": "10:45-11:00",
+        "subject": "Break",
+        "type": "break",
+        "faculty": "",
+        "room": ""
+      },
+      {
+        "time": "11:00-12:00",
+        "subject": "Lib",
+        "type": "lib",
+        "faculty": "",
+        "room": "Library"
+      },
+      {
+        "time": "12:00-12:45",
+        "subject": "Lunch",
+        "type": "break",
+        "faculty": "",
+        "room": ""
+      },
+      {
+        "time": "12:45-13:45",
+        "subject": "ADA",
+        "type": "lab",
+        "faculty": "PVD",
+        "room": "Mechatronics Lab"
+      },
+      {
+        "time": "13:45-14:45",
+        "subject": "Free",
+        "type": "lib",
+        "faculty": "",
+        "room": ""
+      },
+      {
+        "time": "14:45-15:45",
+        "subject": "OE",
+        "type": "lecture",
+        "faculty": "KS",
+        "room": "LH-03"
+      },
+      {
+        "time": "15:45-16:45",
+        "subject": "OE",
+        "type": "lecture",
+        "faculty": "KS",
+        "room": "LH-03"
+      }
+    ],
+    "Sun": [
+      {
+        "time": "All Day",
+        "subject": "Holiday",
+        "type": "break",
+        "faculty": "",
+        "room": ""
+      }
+    ]
+  }
+}
